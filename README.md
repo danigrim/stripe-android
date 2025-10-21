@@ -96,3 +96,5 @@ Get started with our [📚 integration guides](https://stripe.com/docs/payments/
 - The [example project](https://github.com/stripe/stripe-android/tree/master/example) demonstrates other integrations, that give you more control over the user experience:
     - how to use the Stripe class's synchronous and asynchronous methods
     - how to use the CardFormView.
+
+<!-- Verification comment for testing PR workflow -->
